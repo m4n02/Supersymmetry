@@ -147,3 +147,17 @@ tiers.each { tier ->
 //Example ItemMassRegistry.setMass(item_tag, 000.000)
 // we doing food items now
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 77), 158) //Onion
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 80), 19) //Onion Slice
+ItemMassRegistry.setMass(item('minecraft:apple'), 170) //Apple (duh)
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 152), 21) //Apple Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 13), 161) //Cored Apple
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 53), 24) //Apple Structural Mesh
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 17), 103) //Lemon
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 18), 68) //Lime
+
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 15), 13) //Empty Bottle
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 16), 518) //Sparkling Water
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 19), 533) //Etirps
+
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 23), 12320) //Slicer Blade (Flat)
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 24), 16352) //Slicer Blade (Stripes)
