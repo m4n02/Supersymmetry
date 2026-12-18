@@ -158,6 +158,9 @@ ItemMassRegistry.setMass(item('minecraft:carrot'), 78) //Carrot (duh)
 ItemMassRegistry.setMass(item('minecraft:brown_mushroom'), 23) //Brown Mushroom (duh)
 ItemMassRegistry.setMass(item('minecraft:porkchop'), 269) //Raw Porkchop (duh)
 ItemMassRegistry.setMass(item('minecraft:cooked_porkchop'), 215) //Cooked Porkchop (duh)
+ItemMassRegistry.setMass(item('minecraft:beef'), 341) //Raw Beef (duh)
+ItemMassRegistry.setMass(item('minecraft:cooked_beef'), 269) //Steak (duh)
+ItemMassRegistry.setMass(item('minecraft:fish'), 7500) //Raw Fish (duh)
 
 
 
@@ -234,6 +237,28 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 22), 32) //Ba
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 67), 378) //Bacon Sandwich
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1116), 3778) //Toughened Meat
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1120), 3022) //Cooked Meat Ingot
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 68), 1470) //Meat Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 86), 500) //Pre-Sliced Baguette
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 69), 719) //Large Veggie Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 70), 1560) //Large Cheese Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 71), 660) //Large Bacon Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 72), 3734) //Large Meat Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 83), 196) //Unbaked Bun
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 87), 161) //Bun
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 84), 161) //Pre-Sliced Bun
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 88), 234) //Veggie Burger
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 89), 797) //Cheese Burger
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 90), 1672) //Meat Burger
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 91), 30) //Beef Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 95), 151) //Ricotta Piece
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1110), 47) //Gorgonzola Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 109), 950) //Gorgonzola Wheel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 110), 1958) //Salted Gorgonzola Wheel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 111), 1917) //Slightly Aged Gorgonzola Wheel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 112), 1917) //Punctured Gorgonzola Wheel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 113), 1278) //Fully Cured Gorgonzola Wheel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 114), 80) //Gorgonzola Triangular Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 117), 7275) //Rotten Fish
 
 
 
@@ -249,6 +274,8 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 23), 12320) /
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 24), 16352) //Slicer Blade (Stripes)
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 45), 983) //Bread Wooden Form
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 46), 847) //Baguette Wooden Form
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 82), 934) //Bun Wooden Form
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 116), 16352) //Slicer Blades (Eights)
 
 
 
@@ -257,6 +284,6 @@ ItemMassRegistry.setMass(item('gregtech:meta_item_1', 347), 1132) //Empty Wooden
 
 
 
-
 // Stuff i couldn't weigh or not related (those brave enough step forth)
+//S'more S'mingots -> LET ME GET TO THE REGULAR ONES AND THEN WE BALL
 // Everything before and after Mud Bricks
