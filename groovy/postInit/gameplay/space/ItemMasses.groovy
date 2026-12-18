@@ -146,18 +146,107 @@ tiers.each { tier ->
 
 //Example ItemMassRegistry.setMass(item_tag, 000.000)
 // we doing food items now
+
+
+
+// Vanilla Minecraft Food Items
+ItemMassRegistry.setMass(item('minecraft:apple'), 170) //Apple (duh)
+ItemMassRegistry.setMass(item('minecraft:potato'), 185) //Potato (duh)
+ItemMassRegistry.setMass(item('minecraft:baked_potato'), 129) //Baked Potato (duh)
+ItemMassRegistry.setMass(item('minecraft:bread'), 250) //Bread (duh) [Yes the calculations were this perfect, don't worry about it]
+ItemMassRegistry.setMass(item('minecraft:carrot'), 78) //Carrot (duh)
+ItemMassRegistry.setMass(item('minecraft:brown_mushroom'), 23) //Brown Mushroom (duh)
+
+
+
+//GTFO Food Items
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 77), 158) //Onion
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 80), 19) //Onion Slice
-ItemMassRegistry.setMass(item('minecraft:apple'), 170) //Apple (duh)
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 152), 21) //Apple Slice
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 13), 161) //Cored Apple
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 53), 24) //Apple Structural Mesh
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 17), 103) //Lemon
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 18), 68) //Lime
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 25), 166) //Peeled Potato
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 26), 16) //Potato Strip
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 27), 16) //Potato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 28), 11) //Fried Potato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 29), 11) //Batch-Fried Potato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 30), 9) //Oily Potato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 31), 9) //Hot Potato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 32), 8) //Reduced Fat Potato Chip
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 33), 1282) //Partially Filled Bag of Chips
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 34), 15) //Blanched Potato Strip
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 35), 16) //Fried Potato Strip
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 36), 159) //Used Paper Bag
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 37), 1119) //French Fries
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 1), 95) //Paper Bag
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 38), 1283) //Syals
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 39), 944) //Bag O' Chips
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 40), 594) //Kettle Chips
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 41), 815) //Bay Salmon Reduced Fat Chips
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 42), 1893) //Roasted Potato on a Stick
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 50), 294) //Dough
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 47), 294) //Unbaked Bread
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 48), 588) //Unbaked Baguette
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 51), 500) //Baguette [Yes the calculations were this perfect, don't worry about it]
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 52), 9) //Carrot Structural Mesh
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 54), 357024) //Tungstensteel Apple
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 55), 273) //Sugary Dough
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 56), 1092) //Cake Bottom
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 57), 983) //Baked Cake Bottom
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 58), 273) //Pie Crust
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 99), 294) //Flat Dough
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 76), 201) //Tomato
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 79), 25) // Tomato Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1102), 6186) //Large Mozzarella Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1103), 687) //Small Mozzarella Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1104), 549) //Dried Mozzarella Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1105), 494) //Solidified Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 98), 2470) //Mozzarella Ball
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 94), 274) //Mozzarella Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 59), 2640) //Raw Cheese Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 62), 2160) //Cheese Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 75), 2) //Mushroom Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 73), 6) //Olive
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 74), 0) //Olive Slice [So light that it's just not worthy of having a number]
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 60), 1207) //Raw Olive and Mushroom Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 63), 1086) //Olive and Mushroom Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 61), 36752) //Raw Mince Meat Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 64), 33076) //Mince Meat Pizza
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 85), 250) //Pre-Sliced Bread
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 78), 230) //Cucumber
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 81), 29) //Cucumber slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 65), 323) //Veggie Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1106), 2469) //Coagulated Milk Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1107), 38) //Cut Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1108), 48) //Cooked Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1109), 64) //Salted Curd
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 92), 10102) //Cheddar Curd Mold
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 93), 000.000) //Aged Cheddar Mold
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 66), 000.000) //Cheese Sandwich
 
+
+// Honestly i don't know why i sepparated these 3
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 15), 13) //Empty Bottle
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 16), 518) //Sparkling Water
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 19), 533) //Etirps
 
+
+
+// Real Tools for the job (GTFO)
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 23), 12320) //Slicer Blade (Flat)
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 24), 16352) //Slicer Blade (Stripes)
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 45), 983) //Bread Wooden Form
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 46), 847) //Baguette Wooden Form
+
+
+
+//Real Tools part 2, but not GTFO
+ItemMassRegistry.setMass(item('gregtech:meta_item_1', 347), 1132) //Empty Wooden Form
+
+
+
+
+// Stuff i couldn't weigh or not related (those brave enough step forth)
+// Everything before and after Mud Bricks
