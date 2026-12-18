@@ -156,6 +156,8 @@ ItemMassRegistry.setMass(item('minecraft:baked_potato'), 129) //Baked Potato (du
 ItemMassRegistry.setMass(item('minecraft:bread'), 250) //Bread (duh) [Yes the calculations were this perfect, don't worry about it]
 ItemMassRegistry.setMass(item('minecraft:carrot'), 78) //Carrot (duh)
 ItemMassRegistry.setMass(item('minecraft:brown_mushroom'), 23) //Brown Mushroom (duh)
+ItemMassRegistry.setMass(item('minecraft:porkchop'), 269) //Raw Porkchop (duh)
+ItemMassRegistry.setMass(item('minecraft:cooked_porkchop'), 215) //Cooked Porkchop (duh)
 
 
 
@@ -209,7 +211,7 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 59), 2640) //
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 62), 2160) //Cheese Pizza
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 75), 2) //Mushroom Slice
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 73), 6) //Olive
-ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 74), 0) //Olive Slice [So light that it's just not worthy of having a number]
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 74), 1) //Olive Slice [So light that it's just not worthy of having a number]
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 60), 1207) //Raw Olive and Mushroom Pizza
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 63), 1086) //Olive and Mushroom Pizza
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 61), 36752) //Raw Mince Meat Pizza
@@ -223,8 +225,16 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1107), 38)
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1108), 48) //Cooked Curd
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1109), 64) //Salted Curd
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 92), 10102) //Cheddar Curd Mold
-ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 93), 000.000) //Aged Cheddar Mold
-ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 66), 000.000) //Cheese Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 93), 9969) //Aged Cheddar Mold
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 96), 1905) //Cheddar Block
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 97), 212) //Cheddar Slice
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 66), 674) //Cheese Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 108), 45) //Uncooked Bacon
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 22), 32) //Bacon
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 67), 378) //Bacon Sandwich
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1116), 3778) //Toughened Meat
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1120), 3022) //Cooked Meat Ingot
+
 
 
 // Honestly i don't know why i sepparated these 3
