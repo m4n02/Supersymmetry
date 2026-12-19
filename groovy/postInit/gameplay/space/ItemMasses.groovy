@@ -161,6 +161,13 @@ ItemMassRegistry.setMass(item('minecraft:cooked_porkchop'), 215) //Cooked Porkch
 ItemMassRegistry.setMass(item('minecraft:beef'), 341) //Raw Beef (duh)
 ItemMassRegistry.setMass(item('minecraft:cooked_beef'), 269) //Steak (duh)
 ItemMassRegistry.setMass(item('minecraft:fish'), 7500) //Raw Fish (duh)
+ItemMassRegistry.setMass(item('minecraft:red_mushroom'), 62) //Red Mushroom (duh)
+ItemMassRegistry.setMass(item('minecraft:mushroom_stew'), 1835) //Mushroom Stew (duh)
+ItemMassRegistry.setMass(item('minecraft:beetroot'), 279) //Beetroot (duh)
+ItemMassRegistry.setMass(item('minecraft:beetroot_soup'), 1953) //Beetroot Soup (duh)
+ItemMassRegistry.setMass(item('minecraft:rabbit'), 1300) //Raw Rabbit (duh)
+ItemMassRegistry.setMass(item('minecraft:cooked_rabbit'), 858) //Cooked Rabbit (duh)
+ItemMassRegistry.setMass(item('minecraft:rabbit_stew'), 1349) //Rabbit Stew (duh)
 
 
 
@@ -259,13 +266,32 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 112), 1917) /
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 113), 1278) //Fully Cured Gorgonzola Wheel
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 114), 80) //Gorgonzola Triangular Slice
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 117), 7275) //Rotten Fish
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 122), 177) //Banana
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 128), 136) //Peeled Banana
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 127), 41) //Banana Peel
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 123), 176) //Orange
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1092), 8) //Zest
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 124), 188) //Grapes
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 125), 491) //Mango
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 126), 59) //Apricot
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 131), 1787) //Hot Mushroom Stew
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 132), 1894) //Hot Beetroot Soup
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_oredict_item', 1115), 185) //Mashed Potato
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 133), 1308) //Hot Rabbit Stew
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 134), 3528) //Scrap Meat
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 141), 204) //Nailed Onions Kebab
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 142), 189) //Onion Kebab
+ItemMassRegistry.setMass(metaitem('gregtechfoodoption:component.kebab.tomato'), 216) //Nailed Tomatos Kebab
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 144), 197) //Kebabed Tomato
 
 
 
-// Honestly i don't know why i sepparated these 3
+// Drinks n stuff
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 15), 13) //Empty Bottle
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 16), 518) //Sparkling Water
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 19), 533) //Etirps
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 129), 815) //Vodka
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 130), 815) //Leninade
 
 
 
@@ -276,6 +302,7 @@ ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 45), 983) //B
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 46), 847) //Baguette Wooden Form
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 82), 934) //Bun Wooden Form
 ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 116), 16352) //Slicer Blades (Eights)
+ItemMassRegistry.setMass(item('gregtechfoodoption:gtfo_meta_item', 135), 54) //Skewer
 
 
 
@@ -285,5 +312,6 @@ ItemMassRegistry.setMass(item('gregtech:meta_item_1', 347), 1132) //Empty Wooden
 
 
 // Stuff i couldn't weigh or not related (those brave enough step forth)
-//S'more S'mingots -> LET ME GET TO THE REGULAR ONES AND THEN WE BALL
+// S'more S'mingots -> LET ME GET TO THE REGULAR ONES AND THEN WE BALL
 // Everything before and after Mud Bricks
+// Chum and Related
